@@ -7,9 +7,16 @@ Another thing is that you can compare by quickplay and competitive stats
 Scatterplot: shows the relationship between each hero's pick rate and win rate.
 In competitive, the size of each dot also represents ban rates.
 
+<img width="660" height="599" alt="Screenshot 2026-12-11 at 1 20 30 AM" src="https://github.com/user-attachments/assets/060b2588-b71b-47a9-8899-92d77c673b16" />
+
 Line chart: Compares each hero's win rate across the four dropdown combinations of what platform and what game mode
 
+<img width="470" height="361" alt="Screenshot 2026-12-11 at 1 20 43 AM" src="https://github.com/user-attachments/assets/282babbe-0ffb-4eb2-919a-20cafdbe6098" />
+
 Bar chart: shows the average win rate of each 3 roles: Vanguard, Duelist, and Strategist.
+
+<img width="491" height="202" alt="Screenshot 2026-12-11 at 1 20 54 AM" src="https://github.com/user-attachments/assets/f5ccda5b-a89e-4b05-ae7b-1e2259cb4038" />
+
 
 Technical Achievements:
 - Brushing and linking: click and drragging over an area of the scatterplot to select multiple heroes. Graphs update based on selected heroes
@@ -28,5 +35,12 @@ Design achievements:
 - clear labeled buttons so its pretty intuitive to change filters
 
 
+<img width="1438" height="771" alt="Screenshot 2026-12-11 at 1 21 09 AM" src="https://github.com/user-attachments/assets/bc580fc8-265d-4801-99d9-b3fe49755a37" />
+
+
 
 Remember Daredevil is the best hero 
+<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/73c796e4-4960-4b3c-8248-de6afa9a7332" />
+
+<img width="332" height="493" alt="Screenshot 2026-12-11 at 1 22 06 AM" src="https://github.com/user-attachments/assets/e79b9fd5-826f-459a-8eb5-ebe848f55776" />
+
